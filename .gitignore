@@ -1,0 +1,19 @@
+build/
+install/
+log/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+docs/metodychka.pdf
+runs/
+.run/
+# ArduPilot SITL artefacts
+eeprom.bin
+mav*.tlog*
+mav*.parm
+terrain/
+logs/
+docs/report/
+docs/slides/build_slides.js
+docs/

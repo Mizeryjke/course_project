@@ -1,0 +1,14 @@
+R06:
+  table:
+    - [5.2, 0.2]
+    - [7.8, -0.1]
+    - [8.2, 0.8]
+    - [5.8, 1.4]
+    - [4.0, 0.5]
+  corrections:
+    - point: 2
+      offset: [8.0, -0.1]
+      reason: "P2 (-7.8; 0.1) is 0.7 m from the wall x = -7, i.e. on the border of the safe margin; moved to (-8.0; 0.1), 0.9 m from the wall"
+    - point: 5
+      offset: [5.0, 0.5]
+      reason: "P5 (-4.0; -0.5) lies inside the wall x = -4; moved to the approach side, (-5.0; -0.5), 0.9 m from the wall"

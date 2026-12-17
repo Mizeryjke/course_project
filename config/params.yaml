@@ -1,0 +1,42 @@
+variant: 34
+route: R06
+algorithm: B
+safe_margin: 0.7
+max_speed: 0.8
+tolerance: 0.20
+smoothing: until_stable
+researched_parameter: safe_margin
+offset_sign: 1.0
+
+takeoff_altitude: 2.0
+hold_time: 1.0
+landing_altitude: 0.3
+
+unknown_cost: 3.0
+path_block_ratio: 0.7
+replan_period: 1.0
+scan_memory: 3
+
+control_rate: 20.0
+lookahead: 0.6
+speed_gain: 0.8
+min_speed: 0.15
+corner_distance: 0.8
+altitude_gain: 0.8
+max_vertical_speed: 0.3
+
+stop_distance: 0.45
+critical_distance: 0.30
+ahead_cone_deg: 30.0
+timeout_odometry: 1.0
+timeout_scan: 1.0
+timeout_map: 8.0
+timeout_status: 2.0
+timeout_tf: 1.0
+
+startup_timeout: 180.0
+takeoff_timeout: 40.0
+segment_timeout: 90.0
+mission_timeout: 600.0
+replan_timeout: 15.0
+landing_timeout: 60.0

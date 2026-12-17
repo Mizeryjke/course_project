@@ -1,0 +1,55 @@
+T1:
+  description: "Base launch: components, topics, services and TF are checked, no flight"
+  run_mission: false
+
+T2:
+  description: "Full route without an additional obstacle"
+
+T3:
+  description: "Static obstacle on the first segment, created before take-off"
+  obstacles:
+    - name: static_box
+      x: 0.9
+      y: 1.9
+      size: [0.6, 0.6, 3.0]
+      trigger: before_takeoff
+
+T4:
+  description: "Dynamic obstacle on the planned path, created 1.5 s after the first segment started"
+  obstacles:
+    - name: dynamic_box
+      x: 1.3
+      y: 2.8
+      size: [0.6, 0.6, 3.0]
+      trigger: during_flight
+      waypoint: 0
+      delay: 1.5
+
+T5:
+  description: "Route of T2 repeated with a changed researched parameter (safe_margin 0.6 / 0.7 / 0.8)"
+
+T5O:
+  description: "T5 with the static obstacle of T3: the safe margin defines the detour (0.6 / 0.7 / 0.8)"
+  obstacles:
+    - name: static_box
+      x: 0.9
+      y: 1.9
+      size: [0.6, 0.6, 3.0]
+      trigger: before_takeoff
+
+T6:
+  description: "Demo flight 2: static obstacle before take-off and a dynamic one at a random place on the path during the flight"
+  obstacles:
+    - name: static_box
+      x: 0.9
+      y: 1.9
+      size: [0.6, 0.6, 3.0]
+      trigger: before_takeoff
+    - name: dynamic_box
+      size: [0.6, 0.6, 3.0]
+      trigger: during_flight
+      placement: random_on_path
+      waypoint: 0
+      delay: 8.0
+      ahead_min: 2.5
+      ahead_max: 5.0
